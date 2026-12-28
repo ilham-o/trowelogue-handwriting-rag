@@ -151,7 +151,7 @@ Otherwise, the answer quotes the best-matching lines and cites the document and 
 │   ├── index.py         Embeddings and hybrid search
 │   ├── rag.py           Evidence checks and answers
 │   └── evaluate.py      Scoring
-├── design/              Interface prototype (HTML, CSS, JavaScript)
+├── assets/              Trowelogue design (HTML, CSS) and page images
 ├── data/                Sample questions
 ├── outputs/             Extracted text, chunks and results
 └── tests/               Automated tests
@@ -159,14 +159,11 @@ Otherwise, the answer quotes the best-matching lines and cites the document and 
 
 ## Interface
 
-| Version | Where | Status |
-|---|---|---|
-| Streamlit chat | `app.py` | Connected to the pipeline. Shows the retrieved passages. |
-| Trowelogue design | `design/index.html` | Prototype with five prepared answers. Not connected to the pipeline yet. |
+![Trowelogue interface](assets/interface.png)
 
-The prototype shows the planned experience: the answer comes first, and a **See the page** button opens the handwritten page with the supporting lines highlighted. To try it, open `design/index.html` in a browser.
+![Trowelogue refusal](assets/interface-refusal.png)
 
-To connect it, the `findAnswer` function in `design/script.js` needs to call the pipeline through a small web API.
+Run it with `streamlit run app.py`.
 
 ## Results
 
@@ -263,3 +260,7 @@ Vision models are slower, need more hardware, and are more likely to invent flue
 ## Author
 
 I created Trowelogue as a technical test on answering questions from handwritten documents.
+
+![Trowelogue source page](assets/interface-source.png)
+
+![Trowelogue minutes page](assets/interface-minutes.png)

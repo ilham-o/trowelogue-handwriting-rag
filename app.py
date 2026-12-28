@@ -32,9 +32,11 @@ h1 { font-family: "Bricolage Grotesque", sans-serif; color: var(--ink);
 </style>
 """, unsafe_allow_html=True)
 
-st.title("Trowelogue")
-st.markdown('<p class="trowelogue-sub">Riverbend Community Garden</p>',
-            unsafe_allow_html=True)
+st.markdown("""
+<div style="display:flex;gap:14px;align-items:center">
+<svg width="48" height="48" viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="22" fill="#1F6B45"/><path d="M28 16h40a13 13 0 0 1 13 13v26a13 13 0 0 1-13 13H46L30 82V68h-2a13 13 0 0 1-13-13V29a13 13 0 0 1 13-13z" fill="#fff"/><g transform="rotate(45 48 42)"><rect x="44" y="17" width="8" height="15" rx="4" fill="#1B2A5C"/><rect x="46" y="30" width="4" height="8" fill="#1B2A5C"/><path d="M37 37h22v8c0 9-6 14-11 20c-5-6-11-11-11-20z" fill="#1F6B45"/></g></svg>
+<div><h1 style="margin:0">Trowelogue</h1><p class="trowelogue-sub" style="margin:0">Riverbend Community Garden</p></div></div>
+""", unsafe_allow_html=True)
 
 
 @st.cache_resource(show_spinner="Reading the documents (OCR + index)…")
