@@ -159,9 +159,8 @@ Otherwise, the answer quotes the best-matching lines and cites the document and 
 
 ## Interface
 
-![Trowelogue interface](assets/interface.png)
-
-![Trowelogue refusal](assets/interface-refusal.png)
+<p><img src="assets/interface.png" width="49%"> <img src="assets/interface-refusal.png" width="49%"></p>
+<p><img src="assets/interface-source.png" width="49%"> <img src="assets/interface-minutes.png" width="49%"></p>
 
 Run it with `streamlit run app.py`.
 
@@ -260,7 +259,3 @@ Vision models are slower, need more hardware, and are more likely to invent flue
 ## Author
 
 I created Trowelogue as a technical test on answering questions from handwritten documents.
-
-![Trowelogue source page](assets/interface-source.png)
-
-![Trowelogue minutes page](assets/interface-minutes.png)
