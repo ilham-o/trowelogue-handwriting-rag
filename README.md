@@ -58,8 +58,10 @@ The correct answer is $480, from page 1 of the meeting minutes.
 **5. Open the chat.**
 
 ```bash
-streamlit run app.py
+python server.py
 ```
+
+Then open http://localhost:8000 in your browser.
 
 ## Commands
 
@@ -69,7 +71,7 @@ streamlit run app.py
 | `python -m src.pipeline ask "..."` | Answers one question | Terminal |
 | `python -m src.pipeline evaluate` | Scores the chatbot on the test questions | `outputs/evaluation.json` |
 | `python -m src.pipeline demo` | Saves sample questions and answers | `outputs/sample_qa.md` |
-| `streamlit run app.py` | Starts the chat interface | Browser |
+| `python server.py` | Starts the chat interface at http://localhost:8000 | Browser |
 | `python -m unittest discover -s tests -v` | Runs the automated tests | Terminal |
 
 ### Optional settings
@@ -142,7 +144,7 @@ Otherwise, the answer quotes the best-matching lines and cites the document and 
 
 ```text
 .
-├── app.py               Streamlit chat interface
+├── server.py            Serves the design and answers /api/ask
 ├── requirements.txt     Python packages
 ├── src/
 │   ├── pipeline.py      Commands: extract, ask, evaluate, demo
@@ -151,7 +153,8 @@ Otherwise, the answer quotes the best-matching lines and cites the document and 
 │   ├── index.py         Embeddings and hybrid search
 │   ├── rag.py           Evidence checks and answers
 │   └── evaluate.py      Scoring
-├── assets/              Trowelogue design (HTML, CSS) and page images
+├── design/              Trowelogue interface: index.html, style.css, script.js, images/
+├── assets/              Interface screenshots used in this README
 ├── data/                Sample questions
 ├── outputs/             Extracted text, chunks and results
 └── tests/               Automated tests
@@ -159,9 +162,20 @@ Otherwise, the answer quotes the best-matching lines and cites the document and 
 
 ## Interface
 
-<table><tr><td width="50%"><img src="assets/interface.png" width="100%"></td><td width="50%"><img src="assets/interface-refusal.png" width="100%"></td></tr><tr><td width="50%"><img src="assets/interface-source.png" width="100%"></td><td width="50%"><img src="assets/interface-minutes.png" width="100%"></td></tr></table>
+<p align="center"><img src="assets/interface-first.png" width="80%"><br><sub>First load: example questions, no answer yet</sub></p>
 
-Run it with `streamlit run app.py`.
+<table>
+<tr>
+<td width="50%"><img src="assets/interface.png" width="100%"><br><sub>Answered questions with cited sources</sub></td>
+<td width="50%"><img src="assets/interface-refusal.png" width="100%"><br><sub>Honest refusal when the answer is not in the documents</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/interface-source.png" width="100%"><br><sub>See the page: tool maintenance log, highlighted</sub></td>
+<td width="50%"><img src="assets/interface-minutes.png" width="100%"><br><sub>See the page: meeting minutes, highlighted</sub></td>
+</tr>
+</table>
+
+Run it with `python server.py`, then open http://localhost:8000 in your browser.
 
 ## Results
 
