@@ -159,8 +159,7 @@ Otherwise, the answer quotes the best-matching lines and cites the document and 
 
 ## Interface
 
-<p><img src="assets/interface.png" width="49%"> <img src="assets/interface-refusal.png" width="49%"></p>
-<p><img src="assets/interface-source.png" width="49%"> <img src="assets/interface-minutes.png" width="49%"></p>
+<table><tr><td width="50%"><img src="assets/interface.png" width="100%"></td><td width="50%"><img src="assets/interface-refusal.png" width="100%"></td></tr><tr><td width="50%"><img src="assets/interface-source.png" width="100%"></td><td width="50%"><img src="assets/interface-minutes.png" width="100%"></td></tr></table>
 
 Run it with `streamlit run app.py`.
 
