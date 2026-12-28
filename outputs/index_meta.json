@@ -1,0 +1,4 @@
+{
+  "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "n_chunks": 15
+}

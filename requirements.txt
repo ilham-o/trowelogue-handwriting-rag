@@ -1,0 +1,10 @@
+# Core pipeline (extraction, chunking, TF-IDF fallback retrieval, tests)
+numpy>=1.26
+Pillow>=10.0
+# Chat interface
+streamlit>=1.30
+# Open-source models (embeddings + local LLM generation).
+# CPU wheels are enough; see README for the exact install command.
+sentence-transformers>=2.2
+transformers>=4.38
+torch>=2.2

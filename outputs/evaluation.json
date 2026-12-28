@@ -1,0 +1,201 @@
+{
+  "official_files_present": {
+    "data/ground_truth": false,
+    "data/questions.json": false
+  },
+  "extraction_cer_wer": null,
+  "extraction_note": "data/ground_truth was not in the received zip; extraction quality is reported qualitatively in the README instead.",
+  "questions_source": "data/sample_questions.json (written by us — the official data/questions.json was not in the received zip)",
+  "answers": {
+    "passed": 11,
+    "total": 14,
+    "rows": [
+      {
+        "question": "How much will the new solar pump cost, and who will order it?",
+        "answer": "We agreed to buy a new solar pump for $480. Tom will order it before 28 March. The old pump failed twice in February.",
+        "sources": [
+          [
+            "01_meeting_minutes.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.4888,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "What are the garden opening hours from 1 April?",
+        "answer": "From 1 April the garden opens at 8 am and closes qt t pm. It stays closed on Mondays.",
+        "sources": [
+          [
+            "01_meeting_minutes.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.5402,
+        "generator": "extractive",
+        "ok": false
+      },
+      {
+        "question": "How many families are on the waiting list for new plots?",
+        "answer": "The waiting list has 11 families. 3. New plots Six new plots are ready behind the shed.",
+        "sources": [
+          [
+            "01_meeting_minutes.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.521,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "What is the new yearly membership fee?",
+        "answer": "4. Membership fee The yearly fee goes up from $30 to $35.",
+        "sources": [
+          [
+            "01_meeting_minutes.pdf",
+            2
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.5055,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "When is the summer party and what is its budget?",
+        "answer": "5. Summer party The party will be on Saturday 20 June. Budget: $250 maximum.",
+        "sources": [
+          [
+            "01_meeting_minutes.pdf",
+            2
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.3989,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "Which bed is too acidic and what should be added?",
+        "answer": "Bed B is too acidic. Add 2 kg of garden lime and test again after six weeks. Bed D is too dry. Add compost and mulch.",
+        "sources": [
+          [
+            "02_soil_lab_notes.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.4746,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "What is the pH and moisture of bed C?",
+        "answer": "Bed | pH | Moisture | Nitrogen C | 6.8 | 23% | good B | 5.2 | 44 % | low",
+        "sources": [
+          [
+            "02_soil_lab_notes.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.4943,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "How much did the lawn mower blade cost?",
+        "answer": "5 Jan | lawn mower New blade | $42 Date | Tool | Work done | Cost 19 Jon | Hedge trimmer Oil change | $12",
+        "sources": [
+          [
+            "03_tool_maintenance_log.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.365,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "Who has the spare shed key?",
+        "answer": "The spare ched key i¢ with Helen Carter. Repair chop: Miller and Sons, open until 5 pm.",
+        "sources": [
+          [
+            "03_tool_maintenance_log.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.3232,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "On which days can Emma Wilson help as a volunteer?",
+        "answer": "ef can help wrry Widneeday and Friday afternoon prom 2 pm to 5 pm. of worked aa @ most fl can manage atone.",
+        "sources": [
+          [
+            "04_volunteer_letter.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.2788,
+        "generator": "extractive",
+        "ok": false
+      },
+      {
+        "question": "How many kilograms of tomatoes were harvested?",
+        "answer": "Total harvest: 480 kg, Wwe gave 65 kg to the oak Street food bank. Tomatoes | A | 86 kg | 30 kq",
+        "sources": [
+          [
+            "05_harvest_report.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.4183,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "What was the total harvest and how much was given to the food bank?",
+        "answer": "Total harvest: 480 kg, Wwe gave 65 kg to the oak Street food bank. Beans | D | 23 kg | 5 kg",
+        "sources": [
+          [
+            "05_harvest_report.pdf",
+            1
+          ]
+        ],
+        "refused": false,
+        "best_score": 0.3865,
+        "generator": "extractive",
+        "ok": false
+      },
+      {
+        "question": "What is the wifi password of the garden shed?",
+        "answer": "I could not find this in the documents.",
+        "sources": [],
+        "refused": true,
+        "best_score": 0.2243,
+        "generator": "extractive",
+        "ok": true
+      },
+      {
+        "question": "How many chickens does the garden keep?",
+        "answer": "I could not find this in the documents.",
+        "sources": [],
+        "refused": true,
+        "best_score": 0.3278,
+        "generator": "extractive",
+        "ok": true
+      }
+    ]
+  }
+}
